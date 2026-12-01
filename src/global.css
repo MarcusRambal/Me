@@ -1,0 +1,13 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    list-style: none;   
+    font-family: 'Atkinson Hyperlegible', sans-serif;
+
+    --primary-color: #f7c6d0;
+    --secondary-color: #f3a6b8;
+    --accent-color: #e47a9d;
+    --background-color: #fff1e8;
+    --text-color: #5b3a4e;
+}
