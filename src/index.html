@@ -33,8 +33,12 @@
                 <p class="introduction-description" data-i18n="descripcion"></p>
                 <p class="introduction-biography" data-i18n="biografia"></p>
 
-                <div class = "tech-carousel"> 
-
+                <div class="tech-carousel" role="region" aria-labelledby="tech-carousel-title">
+                    <h2 class="visually-hidden" id="tech-carousel-title" data-i18n="technologies"></h2>
+                    <div class="tech-carousel-viewport" tabindex="0">
+                        <ul class="tech-carousel-track"></ul>
+                    </div>
+                    <p class="tech-carousel-message" role="status" hidden></p>
                 </div>
             </div>
 

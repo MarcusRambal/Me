@@ -44,7 +44,6 @@
 
 .introduction{ 
     min-height: calc(100vh - var(--navBar-height));
-    min-height: calc(100dvh - var(--navbar-height));
     display: flex;
     flex-direction: row;
     justify-content: center;
@@ -53,6 +52,7 @@
 
 .left-side {
     flex: 2;
+    min-width: 0;
     margin-left: 5%;
     margin-top: 5%;
 }
@@ -67,7 +67,7 @@
 .left-side .introduction-description {
     font-size: 48px;
     font-weight: bold;
-    margin-top: 10px;
+    margin-top: 30px;
     margin-left: 20px; 
     font-family: "Lobster", sans-serif;
     color: var(--text-color);
@@ -76,19 +76,102 @@
 
 .left-side .introduction-biography {
     font-size: 32px;
-    margin-top: 20px;
+    margin-top: 60px;
     color: var(--text-color);
     width: 80%;
+}
+
+.tech-carousel-title {
+    margin: 52px 0 16px 20px;
+    color: var(--text-color);
+    font-size: 28px;
+}
+
+.tech-carousel {
+    margin-top: 120px;
+    width: min(100%, 900px);
+}
+
+.tech-carousel-viewport {
+    min-width: 0;
+    overflow: hidden;
+    scrollbar-width: none;
+}
+
+.tech-carousel-viewport::-webkit-scrollbar {
+    display: none;
+}
+
+.tech-carousel-track {
+    --tech-carousel-gap: 14px;
+    display: flex;
+    width: max-content;
+    gap: var(--tech-carousel-gap);
+    padding: 8px 0;
+    animation: tech-carousel-scroll 32s linear infinite;
+}
+
+.tech-carousel-track-static {
+    animation: none;
+}
+
+.tech-carousel-item {
+    display: flex;
+    flex: 0 0 112px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    min-height: 126px;
+    padding: 12px 8px;
+    border: 1px solid var(--primary-color);
+    border-radius: 10px;
+    background-color: #fffaf6;
+    color: var(--text-color);
+    font-size: 15px;
+    text-align: center;
+}
+
+.tech-carousel-item img {
+    width: 54px;
+    height: 54px;
+    object-fit: contain;
+}
+
+.tech-carousel-viewport:focus-visible {
+    outline: 3px solid var(--accent-color);
+    outline-offset: 3px;
+}
+
+@keyframes tech-carousel-scroll {
+    to {
+        transform: translateX(calc(-50% - var(--tech-carousel-gap) / 2));
+    }
+}
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    clip-path: inset(50%);
+}
+
+.tech-carousel-message {
+    color: var(--text-color);
 }
 
 
 .right-side {
     flex: 1;
+    min-width: 0;
     display: flex;
     align-items: center;
     flex-direction: column;
     background-color: var(--accent-color);
-    min-height: 100vh; 
+    min-height: 0;
 }
 
 .right-side .lastproject {
@@ -105,17 +188,18 @@
 }
 
 .right-side .lastproject-image {
-    width: 60%;
+    width: min(60%, 360px);
     height: auto;
     margin-top: 20px;
     border-radius: 10px;
 }
 
 .right-side .lastproject-description {
-    font-size: 32px;
+    font-size: clamp(20px, 2.2vw, 32px);
     margin-top: 10px;
     color: var(--background-color);
-    width: 80%;
+    width: min(80%, 520px);
+    overflow-wrap: anywhere;
 }
 
 .repository-btn {
@@ -147,6 +231,13 @@
     min-height: calc(100vh - var(--navBar-height));
     min-height: calc(100dvh - var(--navbar-height));
     padding: 40px 20px;
+    background-color: white;
+}
+
+.about,
+.contact,
+.projects {
+    border-top: 0.5px solid var(--secondary-color);
 }
 
 .about .about-title {
@@ -376,18 +467,269 @@
     line-height: 1.6;
 }
 
-@media (max-width: 768px) {
-    .about-container {
+@media (max-width: 900px) {
+    .navBar {
+        height: auto;
+        min-height: var(--navBar-height);
+        flex-wrap: wrap;
+        gap: 10px;
+        padding: 14px 20px;
+    }
+
+    .navBar ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px;
+    }
+
+    .navBar li {
+        margin: 0 4px;
+    }
+
+    .navBar a {
+        font-size: 16px;
+    }
+
+    .introduction {
+        flex-direction: column;
+        min-height: 0;
+    }
+
+    .left-side {
+        flex: none;
+        margin: 36px 6% 44px;
+    }
+
+    .left-side .introduction-title,
+    .left-side .introduction-description,
+    .left-side .introduction-biography {
+        width: 100%;
+    }
+
+    .left-side .introduction-title {
+        font-size: 30px;
+    }
+
+    .left-side .introduction-description {
+        margin-left: 0;
+        font-size: clamp(32px, 6vw, 44px);
+    }
+
+    .left-side .introduction-biography {
+        font-size: clamp(18px, 3vw, 24px);
+    }
+
+    .tech-carousel {
+        width: 100%;
+        max-width: none;
+    }
+
+    .right-side {
+        flex: none;
+        padding: 32px 24px 40px;
+    }
+
+    .right-side .lastproject {
+        margin-top: 0;
+        font-size: 28px;
+    }
+
+    .right-side .lastproject-image {
+        width: min(75%, 320px);
+    }
+
+    .right-side .lastproject-title {
+        font-size: clamp(30px, 5vw, 38px);
+    }
+
+    .right-side .lastproject-description {
+        width: min(100%, 520px);
+        font-size: clamp(18px, 3vw, 24px);
+        text-align: center;
+    }
+
+    .about {
+        min-height: 0;
+        padding: 36px 6%;
+    }
+
+    .about .about-title {
+        margin: 0 0 20px;
+        font-size: 28px;
+    }
+
+    .about .about-container {
         grid-template-columns: 1fr;
         gap: 20px;
     }
 
     .about .card-left {
-        margin-top: 0;
-        margin-right: 0;
+        margin: 0;
     }
 
     .about .card-right {
-        padding-left: 40px; 
+        padding-left: 40px;
+    }
+
+    .about .card-left h2,
+    .about .card-right h2 {
+        font-size: 30px;
+    }
+
+    .about .card-left p,
+    .about .card-right p {
+        font-size: clamp(17px, 2.5vw, 21px);
+    }
+
+    .contact {
+        min-height: 0;
+        max-height: none;
+        padding: 40px 6%;
+    }
+
+    .contact .contact-title,
+    .contact .contact-container {
+        margin-left: 0;
+    }
+
+    .contact .contact-container a {
+        flex-wrap: wrap;
+        font-size: clamp(16px, 2.4vw, 20px);
+    }
+
+    .contact .contact-container span {
+        overflow-wrap: anywhere;
+    }
+
+    .projects {
+        min-height: 0;
+        padding: 40px 6%;
+    }
+
+    .projects-title {
+        font-size: clamp(26px, 4vw, 32px);
+    }
+
+    .project-card {
+        padding: 20px;
+    }
+
+    .project-title {
+        font-size: clamp(24px, 4vw, 30px);
+    }
+
+    .project-desc {
+        font-size: clamp(17px, 2.4vw, 20px);
+    }
+
+    .project-detail-value {
+        overflow-wrap: anywhere;
+    }
+}
+
+@media (max-width: 480px) {
+    .navBar {
+        padding: 12px;
+    }
+
+    .navBar ul {
+        gap: 6px;
+    }
+
+    .navBar li {
+        margin: 0 2px;
+    }
+
+    .navBar a {
+        font-size: 14px;
+    }
+
+    .left-side {
+        margin: 28px 16px 36px;
+    }
+
+    .left-side .introduction-title {
+        font-size: 26px;
+    }
+
+    .left-side .introduction-biography {
+        font-size: 18px;
+    }
+
+    .tech-carousel-title {
+        margin: 42px 0 14px;
+        font-size: 24px;
+    }
+
+    .tech-carousel {
+        margin-top: 72px;
+    }
+
+    .tech-carousel-item {
+        flex-basis: 104px;
+        min-height: 118px;
+        font-size: 14px;
+    }
+
+    .tech-carousel-item img {
+        width: 50px;
+        height: 50px;
+    }
+
+    .tech-carousel-track {
+        --tech-carousel-gap: 8px;
+        animation-duration: 24s;
+    }
+
+    .right-side {
+        padding: 28px 16px 36px;
+    }
+
+    .about {
+        padding: 32px 16px;
+    }
+
+    .about .card {
+        padding: 22px;
+    }
+
+    .about .card-right {
+        padding-left: 22px;
+    }
+
+    .contact {
+        padding: 36px 16px;
+    }
+
+    .contact .contact-container {
+        gap: 16px;
+    }
+
+    .projects {
+        padding: 32px 16px;
+    }
+
+    .projects .projects-container {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 14px;
+    }
+
+    .project-card {
+        padding: 18px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    .tech-carousel-track {
+        animation: none;
+    }
+
+    .tech-carousel-viewport {
+        overflow-x: auto;
+        scroll-behavior: auto;
     }
 }
