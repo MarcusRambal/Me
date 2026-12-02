@@ -14,10 +14,10 @@
 <body>
             <div class = "navBar">
                 <ul>
-                    <li><a href="index.html" data-i18n="navInicio"></a></li>
-                    <li><a href="#about" data-i18n="navAcercade"></a></li>
-                    <li><a href="projects.html" data-i18n="navProyectos"></a></li>
-                    <li><a href="#contact" data-i18n="navContacto"></a></li>
+                    <li><a href="./index.html" data-i18n="navInicio"></a></li>
+                    <li><a href="./index.html#about" data-i18n="navAcercade"></a></li>
+                    <li><a href="./pages/projects.html" data-i18n="navProyectos"></a></li>
+                    <li><a href="./index.html#contact" data-i18n="navContacto"></a></li>
                 </ul>
 
                 <div class = "language-switcher">
@@ -57,12 +57,12 @@
             <h2 data-i18n="AcercaDeMi" class="about-title"></h2>
 
               <div class="about-container">
-                    <div class="knowledgeLove">
+                    <div class="card card-left">
                         <h2 class="knowledge-title" data-i18n="Conocimiento"></h2>
                         <p class = "knowledge-description" data-i18n="descripcionConocimiento"></p>
                     </div>
 
-                    <div class = "SocialRespect">
+                    <div class = "card card-right">
                         <h2 class="respect-title" data-i18n="Respeto"></h2>
                         <p class = "respect-description" data-i18n="descripcionRespeto"></p>
 
@@ -71,6 +71,34 @@
             
         </section>
 
+        <section class = "contact" id="contact">
+            <h2 data-i18n="Contacto" class="contact-title"></h2>
+
+
+            <div class = "contact-container">
+                <a href="mailto:marcusrambalpreston@gmail.com" class="contact-link" target="_blank">
+                    <img src="../public/email-icon.svg" alt="Icono de Email" width="30" height="30">
+                    <span>marcusrambalpreston@gmail.com</span>
+                </a>
+
+                <a href="https://github.com/MarcusRambal" class="contact-link" target="_blank">
+                    <img src="../public/github-icon.svg" alt="Icono de Github" width="30" height="30">
+                    <span>MarcusRambal</span>
+                </a>
+
+                <a href="https://discordapp.com/users/485134994680053801" class="contact-link" target="_blank">
+                    <img src="../public/discord-icon.svg" alt="Icono de Discord" width="30" height="30">
+                    <span>marcusrambal</span>
+                </a>
+                
+                <a href="https://www.linkedin.com/in/marcusrambalpreston/" class="contact-link" target="_blank">
+                    <img src="../public/linkedin-icon.svg" alt="Icono de LinkedIn" width="30" height="30">
+                    <span>Marcus Rambal Preston</span>
+                </a>
+
+                
+            </div>
+        </section>
 
         <script src="text.js"></script>
 </body>

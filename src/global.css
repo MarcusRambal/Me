@@ -10,4 +10,10 @@
     --accent-color: #e47a9d;
     --background-color: #fff1e8;
     --text-color: #5b3a4e;
+
+    --navBar-height: 80px;
+}
+
+html {
+    scroll-behavior: smooth;
 }

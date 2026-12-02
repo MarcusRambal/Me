@@ -1,0 +1,42 @@
+[
+    {
+            "id": 1, 
+            "title": "SECURE",
+            "linkRepository": "https://github.com/MarcusRambal/SECURE.git",
+
+            "es": {
+                "description": "Aplicacion multiagente para buscar y validar vulnerabilidades web en entornos autorizados",
+                "role": "Lider del equipo y Arquitecto de software",
+                "technologies": ["Python", "FastAPI", "RabbitMq", "Docker", "Ollama", "LangChain", "NextJs"],
+                "features": "Orquestación de agentes para reporte y explotación ética de vulnerabilidades web. Generación automática de reportes con tipo de ataque, comando reproducible.",
+                "extra": "Enfocado principalmente a pentesters para la seguridad de aplicaciones web"
+            },
+            "en": {
+                "description": "Multi-agent application to search and validate web vulnerabilities in authorized environments",
+                "role": "Team leader and software architect",
+                "technologies": ["Python", "FastAPI", "RabbitMq", "Docker", "Ollama", "LangChain", "NextJs"],
+                "features": "Orchestration of agents for reporting and ethical exploitation of web vulnerabilities. Automatic generation of reports with type of attack, reproducible command.",
+                "extra": "Mainly focused on pentesters for web application security"
+            }        
+        },
+        {
+            "id": 2, 
+            "title": "Navega Seguro",
+            "linkRepository": "https://github.com/MarcusRambal/Autoaprendizaje-digital---Clena.git",
+
+            "es": {
+                "description": "Aplicación web de autoaprendizaje para fortalecer las habilidades digitales de las personas adultas mayores.",
+                "role": "Lider del equipo de Desarollo y Desarollador frontend",
+                "technologies": ["TypeScript", "React", "Vite", "NestJs", "Prisma", "PostgreSQL", "Docker"],
+                "features": "Diseño accesible, con navegación sencilla y clara. Contenido educativo para mejorar la alfabetización digital. Evaluaciones y retroalimentación para medir el progreso del usuario.",
+                "extra": "Enfocado principalmente a personas adultas mayores para fortalecer sus habilidades digitales"
+            },
+            "en": {
+                "description": "Self-learning web application to strengthen the digital skills of older adults.",
+                "role": "Development team leader and frontend developer",
+                "technologies": ["TypeScript", "React", "Vite", "NestJs", "Prisma", "PostgreSQL", "Docker"],
+                "features": "Accessible design, with simple and clear navigation. Educational content to improve digital literacy. Assessments and feedback to measure user progress.",
+                "extra": "Mainly focused on older adults to strengthen their digital skills"
+            }
+        }
+]
