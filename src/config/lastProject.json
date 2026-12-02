@@ -1,0 +1,9 @@
+{
+    "name": "SECURE",
+    "img": "../../public/lastProject/lisetteSample.jpg",
+    "description": {
+        "es": "Aplicacion multiagente para buscar y validar vulnerabilidades web en entornos autorizados",
+        "en": "Multi-agent application to search and validate web vulnerabilities in authorized environments"
+    },
+    "LinkRepo": "https://github.com/MarcusRambal/SECURE.git"
+}

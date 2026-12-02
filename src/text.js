@@ -4,12 +4,20 @@ const langTexts = {
     navAcercade: "Acerca de",
     navProyectos: "Proyectos",
     navContacto: "Contacto",
+    projectsPageTitle: "Proyectos",
+    Proyectos: "Proyectos",
+    projectDetails: "Ver detalles",
+    projectDescription: "Descripción",
+    projectRole: "Rol",
+    projectTechnologies: "Tecnologías",
+    projectFeatures: "Características principales",
+    projectExtra: "Información adicional",
+    projectsLoadError: "No se pudieron cargar los proyectos. Inténtalo de nuevo más tarde.",
+    lastProjectLoadError: "No se pudo cargar el último proyecto.",
     titulo: "Hola, soy", 
     descripcion: "Marcus Rambal Preston", 
     biografia: "Estudiante de 10mo semestre de Ingeniería de Sistemas con énfasis en el Desarrollo de software. Me especializo en el desarrollo de aplicaciones de escritorio y aplicaciones web.",
     UltimoProyecto: "Último proyecto",
-    tituloUltimoProyecto: "Secure",
-    descripcionUltimoProyecto: "Aplicación multiagente para buscar y validar vulnerabilidades web.",
     VerProyecto: "Ver Repositorio",
     AcercaDeMi: "Acerca de mí",
     Conocimiento: "Amor por el Conocimiento",
@@ -23,12 +31,20 @@ const langTexts = {
     navAcercade: "About",
     navProyectos: "Projects",
     navContacto: "Contact",
+    projectsPageTitle: "Projects",
+    Proyectos: "Projects",
+    projectDetails: "View details",
+    projectDescription: "Description",
+    projectRole: "Role",
+    projectTechnologies: "Technologies",
+    projectFeatures: "Key features",
+    projectExtra: "Additional information",
+    projectsLoadError: "Projects could not be loaded. Please try again later.",
+    lastProjectLoadError: "The latest project could not be loaded.",
     titulo: "Hi there, I'm", 
     descripcion: "Marcus Rambal Preston", 
     biografia: "10th-semester Systems Engineering student with a focus on software development. I specialize in developing desktop and web applications.",
     UltimoProyecto: "Latest project",
-    tituloUltimoProyecto: "Secure",
-    descripcionUltimoProyecto: "Multi-agent application to find and validate web vulnerabilities.",
     VerProyecto: "View Repository",
     AcercaDeMi: "About me",
     Conocimiento: "Love for Knowledge",
@@ -38,6 +54,8 @@ const langTexts = {
     Contacto: "Contact"
   }
 };
+
+window.langTexts = langTexts;
 
 function switchLang(lang) {
   localStorage.setItem('selectedLang', lang);
@@ -49,6 +67,7 @@ function switchLang(lang) {
        el.textContent = langTexts[lang][key];
     }
   });
+  window.dispatchEvent(new CustomEvent('languageChanged', { detail: { lang } }));
 }
 
 let currentLang = localStorage.getItem('selectedLang') || 'es'; 

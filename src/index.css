@@ -134,6 +134,10 @@
     transition: background-color 0.3s ease;
 }
 
+.repository-btn[hidden] {
+    display: none;
+}
+
 .repository-btn:hover {
     background-color: var(--secondary-color);
 }
@@ -248,10 +252,128 @@
     color: var(--background-color);
     font-size: 24px;
     transition: color 0.3s ease;
-    
     display: flex;    
     align-items: center; 
     gap: 10px;      
+}
+
+.projects {
+    min-height: calc(100vh - var(--navBar-height));
+    padding: 48px max(6vw, 24px);
+    background-color: var(--background-color);
+    color: var(--text-color);
+}
+
+.projects-title {
+    margin-bottom: 24px;
+    font-size: 32px;
+}
+
+.projects-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+    gap: 20px;
+}
+
+.project-card {
+    align-self: start;
+    padding: 24px;
+    border: 1px solid var(--primary-color);
+    border-radius: 12px;
+    background-color: #fffaf6;
+    box-shadow: 0 6px 16px rgba(91, 58, 78, 0.08);
+}
+
+.project-title {
+    margin-bottom: 8px;
+    font-size: 32px;
+}
+
+.project-desc {
+    line-height: 1.6;
+    font-size: 20px;
+}
+
+.repo-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 16px;
+    color: var(--text-color);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.repo-link:hover {
+    color: var(--accent-color);
+}
+
+.project-details {
+    margin-top: 20px;
+    border-top: 1px solid var(--primary-color);
+}
+
+.project-details-toggle {
+    padding: 16px 0 0;
+    color: var(--text-color);
+    cursor: pointer;
+    font-weight: bold;
+    list-style: none;
+}
+
+.project-details-toggle::-webkit-details-marker {
+    display: none;
+}
+
+.project-details-toggle::after {
+    float: right;
+    content: "+";
+}
+
+.project-details[open] .project-details-toggle::after {
+    content: "-";
+}
+
+.project-details-content {
+    display: grid;
+    gap: 20px;
+    padding-top: 20px;
+}
+
+.project-detail-label {
+    margin-bottom: 6px;
+    font-size: 20px;
+}
+
+.project-detail-value {
+    line-height: 1.6;
+}
+
+.tech-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 0;
+}
+
+.tech-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 10px;
+    border-radius: 10px;
+    background-color: var(--background-color);
+    font-size: 14px;
+}
+
+.tech-tag img {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+}
+
+.projects-message {
+    line-height: 1.6;
 }
 
 @media (max-width: 768px) {
