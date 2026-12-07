@@ -6,6 +6,7 @@ const langTexts = {
     navContacto: "Contacto",
     projectsPageTitle: "Proyectos",
     Proyectos: "Proyectos",
+    CV: "Descargar CV",
     projectDetails: "Ver detalles",
     projectDescription: "Descripción",
     projectRole: "Rol",
@@ -33,7 +34,8 @@ const langTexts = {
     descripcionConocimiento: "Me apasiona aprender y explorar constantemente nuevas tecnologías. Mi mayor motivación es transformar ese aprendizaje en soluciones útiles, cercanas y valiosas que mejoren la vida de las personas.",
     descripcionRespeto: "Valoro la diversidad de ideas y perspectivas. En el trabajo en equipo priorizo la escucha activa, la comunicación honesta y el debate constructivo centrado en las ideas, cuidando siempre el respeto hacia los demás.",
     descripcionIngenieria: "Me enfoco en diseñar soluciones limpias, eficientes y centradas en las personas. Disfruto tanto liderar la arquitectura de un proyecto como aterrizar los detalles técnicos para que el producto final sea sólido y fácil de usar",
-    Contacto: "Contacto"
+    Contacto: "Contacto",
+    contactDescription: "¿Buscas un desarrollador para tu equipo o tienes un proyecto en mente? Escríbeme"
   },
   en: { 
     navInicio: "Home",
@@ -42,6 +44,7 @@ const langTexts = {
     navContacto: "Contact",
     projectsPageTitle: "Projects",
     Proyectos: "Projects",
+    CV: "Download CV",
     projectDetails: "View details",
     projectDescription: "Description",
     projectRole: "Role",
@@ -60,7 +63,8 @@ const langTexts = {
     QueHago: "What I Do",
     descripcionFrontend: "Creating accessible interfaces and lightweight desktop applications.",
     descripcionBackend: "Designing APIs, event/container-based architectures, and integrating language models and agents.",
-  
+    FrontendTitulo: "Web & Desktop Development",
+    BackendTitulo: "Backend & AI",
     AcercaDeMi: "About me",
     Conocimiento: "Love for Knowledge",
     Respeto: "Openness and respect in social interactions",
@@ -68,7 +72,9 @@ const langTexts = {
     descripcionConocimiento: "I am passionate about learning and exploring new technologies constantly. My greatest motivation is to transform that learning into useful, approachable, and valuable solutions that improve people's lives.",
     descripcionRespeto: "I value the diversity of ideas and perspectives. In team settings, I prioritize active listening, honest communication, and constructive debate centered on ideas, always striving to show respect for others.",
     descripcionIngenieria: "I focus on designing clean, efficient, and user-centered solutions. I enjoy both leading the architecture of a project and implementing the technical details to ensure the final product is solid and easy to use.",
-    Contacto: "Contact"
+    Contacto: "Contact",
+    contactDescription: "Looking for a developer for your team or have a project in mind? Reach out to me"
+
   }
 };
 
