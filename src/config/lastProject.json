@@ -1,6 +1,6 @@
 {
     "name": "SECURE",
-    "img": "../../public/lastProject/lisetteSample.jpg",
+    "img": "../../public/lastProject/home-secure.png",
     "description": {
         "es": "Aplicacion multiagente para buscar y validar vulnerabilidades web en entornos autorizados",
         "en": "Multi-agent application to search and validate web vulnerabilities in authorized environments"

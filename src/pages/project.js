@@ -82,7 +82,20 @@ function renderProjects() {
     githubIcon.width = 20;
     githubIcon.height = 20;
     repositoryLink.append(githubIcon, document.createTextNode(text.VerProyecto));
-    preview.append(repositoryLink);
+    const actions = document.createElement("div");
+    actions.className = "project-actions";
+    actions.append(repositoryLink);
+
+    if (typeof project.demo === "string" && project.demo.trim()) {
+      const demoLink = document.createElement("a");
+      demoLink.className = "demo-link";
+      demoLink.href = project.demo;
+      demoLink.target = "_blank";
+      demoLink.rel = "noopener noreferrer";
+      demoLink.textContent = text.projectDemo;
+      actions.append(demoLink);
+    }
+    preview.append(actions);
 
     const details = document.createElement("details");
     details.className = "project-details";
@@ -118,6 +131,38 @@ function renderProjects() {
 
     addProjectDetail(content, text.projectFeatures, localized.features);
     addProjectDetail(content, text.projectExtra, localized.extra);
+
+    const screenshots = Array.isArray(project.screenshots)
+      ? project.screenshots.filter((screenshot) => typeof screenshot === "string" && screenshot.trim())
+      : [];
+    if (screenshots.length > 0) {
+      const gallery = document.createElement("details");
+      gallery.className = "project-screenshots";
+      gallery.append(
+        createTextElement("summary", "project-screenshots-toggle", `${text.projectScreenshots} (${screenshots.length})`)
+      );
+
+      const galleryList = document.createElement("div");
+      galleryList.className = "project-screenshots-list";
+      screenshots.forEach((screenshot, index) => {
+        const imageLink = document.createElement("a");
+        imageLink.href = screenshot;
+        imageLink.target = "_blank";
+        imageLink.rel = "noopener noreferrer";
+        imageLink.setAttribute("aria-label", `${project.title} - ${text.projectScreenshots} ${index + 1}`);
+
+        const image = document.createElement("img");
+        image.src = screenshot;
+        image.alt = `${project.title} - ${text.projectScreenshots} ${index + 1}`;
+        image.loading = "lazy";
+        imageLink.append(image);
+        galleryList.append(imageLink);
+      });
+
+      gallery.append(galleryList);
+      content.append(gallery);
+    }
+
     details.append(content);
     card.append(preview, details);
     container.append(card);

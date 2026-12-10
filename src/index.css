@@ -504,7 +504,7 @@
 
 .projects-container {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+    grid-template-columns: minmax(0, 1fr);
     gap: 20px;
 }
 
@@ -527,11 +527,18 @@
     font-size: 20px;
 }
 
+.project-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+    margin-top: 16px;
+}
+
 .repo-link {
     display: inline-flex;
     align-items: center;
     gap: 8px;
-    margin-top: 16px;
     color: var(--text-color);
     font-weight: bold;
     text-decoration: none;
@@ -539,6 +546,30 @@
 
 .repo-link:hover {
     color: var(--accent-color);
+}
+
+.demo-link {
+    display: inline-flex;
+    align-items: center;
+    min-height: 42px;
+    padding: 10px 16px;
+    border-radius: 8px;
+    background-color: var(--accent-color);
+    color: var(--background-color);
+    font-weight: bold;
+    text-decoration: none;
+    transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.demo-link:hover {
+    background-color: var(--secondary-color);
+    color: var(--text-color);
+    transform: translateY(-1px);
+}
+
+.demo-link:focus-visible {
+    outline: 3px solid var(--text-color);
+    outline-offset: 3px;
 }
 
 .project-details {
@@ -580,6 +611,66 @@
 
 .project-detail-value {
     line-height: 1.6;
+}
+
+.project-screenshots {
+    padding-top: 16px;
+    border-top: 1px solid var(--primary-color);
+}
+
+.project-screenshots-toggle {
+    display: block;
+    padding: 12px 16px;
+    border-radius: 8px;
+    background-color: var(--primary-color);
+    color: var(--text-color);
+    cursor: pointer;
+    font-weight: bold;
+    list-style: none;
+    transition: background-color 0.2s ease;
+}
+
+.project-screenshots-toggle:hover {
+    background-color: var(--secondary-color);
+}
+
+.project-screenshots-toggle:focus-visible {
+    outline: 3px solid var(--text-color);
+    outline-offset: 3px;
+}
+
+.project-screenshots-toggle::-webkit-details-marker {
+    display: none;
+}
+
+.project-screenshots-toggle::after {
+    float: right;
+    content: "+";
+}
+
+.project-screenshots[open] .project-screenshots-toggle::after {
+    content: "-";
+}
+
+.project-screenshots-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr));
+    gap: 16px;
+    margin-top: 16px;
+}
+
+.project-screenshots-list a {
+    display: block;
+    overflow: hidden;
+    border: 1px solid var(--primary-color);
+    border-radius: 8px;
+    background-color: white;
+}
+
+.project-screenshots-list img {
+    width: 100%;
+    height: 300px;
+    object-fit: contain;
 }
 
 .tech-list {

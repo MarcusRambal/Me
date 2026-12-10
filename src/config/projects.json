@@ -3,7 +3,19 @@
             "id": 1, 
             "title": "SECURE",
             "linkRepository": "https://github.com/MarcusRambal/SECURE.git",
-
+            "demo": "",
+            "screenshots": [
+                "../../public/screenshots/SECURE/home-secure.png",
+                "../../public/screenshots/SECURE/home2-secure.png",
+                "../../public/screenshots/SECURE/input-secure.png",
+                "../../public/screenshots/SECURE/panel1-secure.png",
+                "../../public/screenshots/SECURE/panel2-secure.png",
+                "../../public/screenshots/SECURE/panel3-secure.png",
+                "../../public/screenshots/SECURE/panel4-secure.png",
+                "../../public/screenshots/SECURE/panel5-secure.png",
+                "../../public/screenshots/SECURE/panel6-secure.png",
+                "../../public/screenshots/SECURE/panel7-secure.png"
+            ],
             "es": {
                 "description": "Aplicacion multiagente para buscar y validar vulnerabilidades web en entornos autorizados",
                 "role": "Lider del equipo y Arquitecto de software",
@@ -23,6 +35,27 @@
             "id": 2, 
             "title": "Navega Seguro",
             "linkRepository": "https://github.com/MarcusRambal/Autoaprendizaje-digital---Clena.git",
+            "screenshots": [
+                "../../public/screenshots/navegaSeguro/image.png",
+                "../../public/screenshots/navegaSeguro/image%20copy.png",
+                "../../public/screenshots/navegaSeguro/image%20copy%202.png",
+                "../../public/screenshots/navegaSeguro/image%20copy%203.png",
+                "../../public/screenshots/navegaSeguro/image%20copy%204.png",
+                "../../public/screenshots/navegaSeguro/image%20copy%205.png",
+                "../../public/screenshots/navegaSeguro/image%20copy%206.png",
+                "../../public/screenshots/navegaSeguro/image%20copy%207.png",
+                "../../public/screenshots/navegaSeguro/image%20copy%208.png",
+                "../../public/screenshots/navegaSeguro/image%20copy%209.png",
+                "../../public/screenshots/navegaSeguro/image%20copy%2010.png",
+                "../../public/screenshots/navegaSeguro/image%20copy%2011.png",
+                "../../public/screenshots/navegaSeguro/image%20copy%2012.png",
+                "../../public/screenshots/navegaSeguro/image%20copy%2013.png",
+                "../../public/screenshots/navegaSeguro/image%20copy%2014.png",
+                "../../public/screenshots/navegaSeguro/image%20copy%2015.png",
+                "../../public/screenshots/navegaSeguro/image%20copy%2016.png",
+                "../../public/screenshots/navegaSeguro/image%20copy%2017.png",
+                "../../public/screenshots/navegaSeguro/image%20copy%2018.png"
+            ],
 
             "es": {
                 "description": "Aplicación web de autoaprendizaje para fortalecer las habilidades digitales de las personas adultas mayores.",
@@ -37,6 +70,69 @@
                 "technologies": ["TypeScript", "React", "Vite", "NestJs", "Prisma", "PostgreSQL", "Docker"],
                 "features": "Accessible design, with simple and clear navigation. Educational content to improve digital literacy. Assessments and feedback to measure user progress.",
                 "extra": "Mainly focused on older adults to strengthen their digital skills"
+            }
+        },
+        {
+
+            "id": 3,
+            "title": "GestPaletteTs",
+            "linkRepository": "https://github.com/MarcusRambal/GestPaletteTs.git",
+
+            "es": {
+                "description": "Aplicación de escritorio para el manejo de ventas y facturación en frupalette Mi plaza los robles.",
+                "role": "Desarollador",
+                "technologies": ["TypeScript", "Electron", "Html", "Css", "SQLite"],
+                "features": "Diseño para ventas rapidas, con navegación sencilla y clara, optimizada para computadores viejos.",
+                "extra": "Aplicación diseñada para operar sin conexión, con sincronización de ventas al recuperar internet."
+            },
+            "en": {
+                "description": "Desktop application for managing sales and invoicing in Frupalette Mi plaza los robles.",
+                "role": "Developer",
+                "technologies": ["TypeScript", "Electron", "Html", "Css", "SQLite"],
+                "features": "Fast sales design, with simple and clear navigation, optimized for older computers.",
+                "extra": "Application designed to operate offline, syncing sales data once connectivity is restored."
+            }
+        },
+
+        {
+            "id": 4,
+            "title": "DartAppForBrightSpace",
+            "demo": "https://www.youtube.com/watch?v=SyihjrFyRDM",
+            "linkRepository": "https://github.com/MarcusRambal/DartAppForBrightSpace.git",
+            "es": {
+                "description": "Aplicación móvil para facilitar la evaluación entre pares del trabajo colaborativo en cursos de Brightspace.",
+                "role": "Desarrollador",
+                "technologies": ["Dart", "Flutter"],
+                "features": "Autenticación basada en roles (docente y estudiante) mediante Roble. Importación de grupos desde archivos CSV/Excel de Brightspace, creación de evaluaciones intermedias o finales con visibilidad configurable, cálculo automático de promedios y detección de casos excepcionales.",
+                "extra": "Version en React Native https://github.com/MarcusRambal/ReactAppForBrightSpace.git"
+            },
+            "en": {
+                "description": "Mobile application to streamline peer evaluation of collaborative work within Brightspace courses.",
+                "role": "Developer",
+                "technologies": ["Dart", "Flutter"],
+                "features": "Role-based authentication (instructor and student) via Roble. Group import from Brightspace CSV/Excel files, intermediate or final peer assessments with configurable result visibility, automated grade averaging, and outlier detection.",
+                "extra": "React Native version: https://github.com/MarcusRambal/ReactAppForBrightSpace.git"
+            }
+        },
+
+        {
+            "id": 5,
+            "title": "People Management",
+
+            "linkRepository": "https://github.com/Charlsz/people-management.git",
+            "es": {
+                "description": "Sistema de gestión de datos personales basado en microservicios con auditoría completa y consultas en lenguaje natural mediante n8n y RAG.",
+                "role": "Desarrollador frontend",
+                "technologies": ["NextJs", "React", "Css", "PostgreSQL", "Supabase", "Docker", "n8n"],
+                "features": "Autenticación y almacenamiento de fotos con Supabase, CRUD de personas con validaciones estrictas e historial de logs filtrable por tipo, documento y fecha. Consultas conversacionales sobre registros usando flujos de n8n con RAG sobre PostgreSQL.",
+                "extra": "Arquitectura desacoplada en contenedores Docker con microservicios independientes por operación y servicio de consulta habilitable bajo demanda"
+            },
+            "en": {
+                "description": "Microservices-based personal data management system featuring full transaction auditing and natural language queries via n8n and RAG.",
+                "role": "Frontend Developer",
+                "technologies": ["NextJs", "React", "Css", "PostgreSQL", "Supabase", "Docker", "n8n"],
+                "features": "Authentication and photo storage via Supabase, people CRUD with strict form validations, and audit logs filterable by type, document ID, and date. Natural language querying over records powered by n8n workflows and RAG on PostgreSQL.",
+                "extra": "Decoupled Docker container architecture with independent microservices per operation and an on-demand query service"
             }
         }
 ]
